@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.controller.FormularioController" stylesheets="@estilos.css">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="FICHA DE VEHÍCULO" styleClass="titulo"/>
+
+    <GridPane hgap="10" vgap="8">
+        <Label text="Tipo Vehículo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbTipo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Patente:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtPatente" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Marca:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Modelo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Año (1980-Actual):" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAnio" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Kilometraje:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtKm" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbEstado" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="RUT Propietario:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtRut" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Label text="Nombre Propietario:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtNombreProp" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Label text="Teléfono (9 dígitos):" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtTelefono" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+        <Label text="[Auto] Puertas (2-5):" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtPuertas" GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+
+        <Label text="[Auto] Combustible:" GridPane.rowIndex="4" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cbCombustible" GridPane.rowIndex="4" GridPane.columnIndex="3"/>
+
+        <Label text="[Moto] Cilindrada:" GridPane.rowIndex="5" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtCilindrada" GridPane.rowIndex="5" GridPane.columnIndex="3"/>
+
+        <Label text="[Moto] Tipo Uso:" GridPane.rowIndex="6" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cbTipoUso" GridPane.rowIndex="6" GridPane.columnIndex="3"/>
+
+        <Label text="[Camión] Carga (Ton):" GridPane.rowIndex="7" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtCarga" GridPane.rowIndex="7" GridPane.columnIndex="3"/>
+
+        <Label text="[Camión] Ejes (2-9):" GridPane.rowIndex="8" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtEjes" GridPane.rowIndex="8" GridPane.columnIndex="3"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="GUARDAR" onAction="#handleGuardar" styleClass="btn-primario"/>
+        <Button text="CANCELAR" onAction="#handleCancelar"/>
+    </HBox>
+</VBox>
